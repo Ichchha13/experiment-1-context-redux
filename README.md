@@ -1,70 +1,54 @@
-# Getting Started with Create React App
+# Experiment 1
+State Management using Context API and Redux Toolkit
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Aim  
+To develop state management workflows using Context API for authentication and Redux Toolkit for product and cart management in a React application.
 
-## Available Scripts
+Tools and Technologies Used  
+React.js  
+Context API  
+Redux Toolkit  
+JavaScript  
+HTML  
+CSS  
+VS Code  
+GitHub  
 
-In the project directory, you can run:
+Project Description  
+This project demonstrates the use of Context API to manage authentication state and Redux Toolkit to manage product and cart state in a React application. The authentication module stores login status, username, role, and token. The product module allows adding, updating, and removing products, while the cart module manages selected products for users.
 
-### `npm start`
+Authentication Module (Context API)  
+Stores isLoggedIn, userName, role, and token  
+Provides login and logout functionality  
+Authentication state is accessible across components  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Product Management Module (Redux Toolkit)  
+Add products  
+Update products  
+Remove products  
+Display product list dynamically  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Cart Module (Redux Toolkit)  
+Add products to cart  
+Display cart items separately  
 
-### `npm test`
+Application Workflow  
+User logs in using the login form  
+Authentication state is managed using Context API  
+Admin users can add, update, and remove products  
+Normal users can view products and add them to the cart  
+Redux Toolkit updates the UI when actions are dispatched  
+User can logout and clear authentication state  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Result  
+The application successfully implements authentication using Context API and product and cart state management using Redux Toolkit. Role-based access control is achieved, and the UI updates dynamically based on state changes.
 
-### `npm run build`
+Submission Details  
+Experiment Number: 1  
+Last Date of Submission: 18 January 2026  
+Submission Mode: GitHub Repository  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Student Details  
+Name: Ichchha Sharma 
+Roll Number:  23BIS70037
+Course:  BE CSE-IS
